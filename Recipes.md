@@ -1,0 +1,1 @@
+Share your wiredep configuration to support non-default filetypes.
