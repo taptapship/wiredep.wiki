@@ -1,6 +1,6 @@
 Share your wiredep configuration to support non-default filetypes.
 
-## Drupal Theme Files - [@EvanLonely](http://twitter.com/EvanLovely) 
+## Drupal Theme Files - [@EvanLovely](http://twitter.com/EvanLovely) 
 
 ```js
 drupal: {
